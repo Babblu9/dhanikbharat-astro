@@ -1,0 +1,38 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Navbar } from '../components/Layout/Navbar';
+import { Hero } from '../components/Sections/Hero';
+import { Courses } from '../components/Sections/Courses';
+import { WhyDhanik } from '../components/Sections/WhyDhanik';
+import { Facilities } from '../components/Sections/Facilities';
+import { VisionMission } from '../components/Sections/VisionMission';
+import { People } from '../components/Sections/People';
+import { VideoSection } from '../components/Sections/VideoSection';
+import { Careers } from '../components/Sections/Careers';
+import { Gallery } from '../components/Sections/Gallery';
+import { CTA } from '../components/Sections/CTA';
+import { Footer } from '../components/Layout/Footer';
+
+// Data loading happens at build time in Astro frontmatter if needed, 
+// but our components load data internally via the utils/dataLoader.
+// Since that's client-side compatible TS, it works fine.
+---
+
+<Layout title="Dhanik Bharat Educational Institutions">
+	<Navbar client:load />
+	
+	<main>
+		<Hero client:load />
+		<VideoSection client:visible />
+		<Courses />
+		<WhyDhanik />
+		<Facilities />
+		<VisionMission />
+		<People client:visible />
+		<Careers />
+		<Gallery client:only="react" />
+		<CTA />
+	</main>
+
+	<Footer />
+</Layout>

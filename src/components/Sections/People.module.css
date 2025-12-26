@@ -1,0 +1,94 @@
+.peopleSection {
+    background-color: white;
+}
+
+.carouselContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.scrollArea {
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    scroll-snap-type: x text;
+    /* Smoother than mandatory for dragging */
+    padding: 2rem 1rem;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    cursor: grab;
+    /* Show grab cursor */
+    scroll-behavior: smooth;
+    width: 100%;
+}
+
+.scrollArea:active {
+    cursor: grabbing;
+}
+
+.scrollArea::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    flex: 0 0 300px;
+    /* Fixed width cards */
+    scroll-snap-align: center;
+    background: white;
+    border: 1px solid #eee;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform var(--transition-normal);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.imageWrapper {
+    width: 100%;
+    height: 350px;
+    /* Tall rectangular image */
+    background-color: #f4f6f8;
+    overflow: hidden;
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    /* Focus on faces */
+}
+
+.info {
+    padding: 1.5rem;
+    text-align: left;
+    border-top: 1px solid #f0f0f0;
+}
+
+.name {
+    font-size: 1.1rem;
+    color: var(--col-text-main);
+    margin-bottom: 0.25rem;
+    font-weight: 700;
+}
+
+.role {
+    font-size: 0.9rem;
+    color: var(--col-text-muted);
+    font-weight: 500;
+}
+
+/* Navigation Buttons */
+/* Navigation Styles Removed */
+
+@media (max-width: 768px) {
+    .card {
+        flex: 0 0 260px;
+    }
+}

@@ -1,0 +1,98 @@
+.facilities {
+    background-color: var(--col-bg-main);
+    padding-bottom: 5rem;
+}
+
+.grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 2.5rem;
+    margin-top: 4rem;
+    padding: 2rem 1rem 4rem 1rem;
+    /* Extra padding for hover effects */
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.grid::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    flex: 0 0 320px;
+    scroll-snap-align: center;
+    background: white;
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, var(--col-primary-red), var(--col-primary-green));
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+.card:hover::before {
+    opacity: 1;
+}
+
+.iconPlaceholder {
+    font-size: 3.5rem;
+    margin-bottom: 2rem;
+    background: linear-gradient(135deg, #f0f0f0 0%, #ffffff 100%);
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.4s, background 0.4s, color 0.4s;
+    color: var(--col-text-main);
+}
+
+.card:hover .iconPlaceholder {
+    transform: scale(1.1) rotate(5deg);
+    background: linear-gradient(135deg, var(--col-primary-red) 0%, #ff4d6d 100%);
+    color: white;
+    box-shadow: 0 15px 30px rgba(220, 0, 48, 0.3);
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: var(--col-text-main);
+    transition: color 0.3s;
+}
+
+.card:hover h3 {
+    color: var(--col-primary-red);
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: var(--col-text-muted);
+    line-height: 1.7;
+}

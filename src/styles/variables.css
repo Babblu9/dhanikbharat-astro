@@ -1,0 +1,55 @@
+:root {
+    /* Brand Colors from Images */
+    --col-primary-red: #e60023;
+    /* Vibrant Red for CTA/Accents */
+    --col-primary-green: #006837;
+    /* Educational Green (Vision section) */
+    --col-dark-blue: #1c1f2e;
+    /* Dark Blue for Course Cards */
+
+    /* Usage mappings */
+    --col-primary: var(--col-primary-green);
+    /* Default primary text/logo */
+    --col-accent: var(--col-primary-red);
+
+    --col-bg-main: #ffffff;
+    --col-bg-alt: #f4f6f8;
+    /* Soft Gray for backgrounds */
+
+    --col-text-main: #1f2937;
+    --col-text-muted: #6b7280;
+    --col-text-light: #ffffff;
+
+    /* Typography */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+    /* User requested Poppins everywhere */
+
+    /* Spacing */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 3rem;
+    --space-xl: 5rem;
+    --space-site: 5%;
+
+    /* Borders & Shadows */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    /* Requested border radius for all boxes */
+    --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-card: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (max-width: 768px) {
+    :root {
+        --space-site: 1rem;
+        --space-lg: 2rem;
+        --space-xl: 3rem;
+    }
+}

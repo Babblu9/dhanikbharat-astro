@@ -1,0 +1,84 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgba(255, 255, 255, 0.8);
+    /* Semi-transparent */
+    backdrop-filter: blur(10px);
+    /* Blur effect */
+    -webkit-backdrop-filter: blur(10px);
+    /* For Safari */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 1rem 0;
+    transition: all var(--transition-normal);
+}
+
+.navInner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logoImg {
+    height: 50px;
+    width: auto;
+}
+
+.logoText {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--col-primary);
+    line-height: 1.1;
+    display: block;
+}
+
+.hidden {
+    display: none;
+}
+
+.navLinks {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.navLink {
+    font-family: var(--font-body);
+    font-weight: 600;
+    /* Bolder font like in image */
+    color: var(--col-primary-green);
+    /* Dark educational green for links */
+    transition: color var(--transition-fast);
+    font-size: 0.95rem;
+    letter-spacing: 0.01em;
+}
+
+.navLink:hover {
+    color: var(--col-primary-red);
+    /* Red on hover */
+}
+
+.mobileToggle {
+    display: none;
+    font-size: 1.5rem;
+    color: var(--col-primary);
+}
+
+@media (max-width: 900px) {
+    .navLinks {
+        display: none;
+        /* Mobile menu implementation later if needed, simple hide for now */
+    }
+
+    .mobileToggle {
+        display: block;
+    }
+}

@@ -1,0 +1,230 @@
+{
+  "site": {
+    "name": "Dhanik Bharat Educational Institutions",
+    "tagline": "Success, Not Just Stress",
+    "description": "Integrated Intermediate Foundation (11 & 12) blending academics, innovation, and student well-being.",
+    "logo": {
+      "src": "/logo-full.png",
+      "alt": "Dhanik Bharat Logo"
+    }
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Courses",
+        "href": "#courses"
+      },
+      {
+        "label": "About Us",
+        "href": "#about-us"
+      },
+      {
+        "label": "Facilities",
+        "href": "#facilities"
+      },
+      {
+        "label": "Gallery",
+        "href": "#gallery"
+      },
+      {
+        "label": "Events",
+        "href": "#events"
+      },
+      {
+        "label": "Careers",
+        "href": "#careers"
+      },
+      {
+        "label": "Enquiry",
+        "href": "#enquiry-form"
+      }
+    ]
+  },
+  "hero": {
+    "hookLine": "Success, Not Just Stress",
+    "subHook": "An Integrated Intermediate Foundation that nurtures calm minds, strong concepts, and confident achievers.",
+    "type": "carousel",
+    "slides": [
+      {
+        "image": "https://i0.wp.com/dhanikbharat.org/wp-content/uploads/2025/10/2-2.png?fit=2560%2C958&ssl=1"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=2604&auto=format&fit=crop"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=2670&auto=format&fit=crop"
+      }
+    ]
+  },
+  "courses": {
+    "sectionTitle": "Integrated Intermediate Foundation Courses",
+    "items": [
+      {
+        "title": "IIT – JEE (MPC)",
+        "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=2670&auto=format&fit=crop",
+        "focus": [
+          "JEE Mains & Advanced",
+          "Olympiads",
+          "Strong conceptual foundation",
+          "Analytical problem-solving"
+        ]
+      },
+      {
+        "title": "NEET (BiPC)",
+        "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2670&auto=format&fit=crop",
+        "focus": [
+          "NEET",
+          "AIIMS",
+          "JIPMER",
+          "Medical career pathways"
+        ]
+      }
+    ]
+  },
+  "whyDhanikBharat": {
+    "sectionTitle": "Why Dhanik Bharat?",
+    "items": [
+      {
+        "title": "Results without the Burnout",
+        "description": "A stress-aware academic framework that maximizes results while protecting mental health."
+      },
+      {
+        "title": "Calm Minds Win",
+        "description": "Mindful learning practices that help students perform better under pressure."
+      },
+      {
+        "title": "Built on Integrity",
+        "description": "Transparent systems, ethical mentoring, and trust-first education."
+      },
+      {
+        "title": "Goals That Fit Like a Glove",
+        "description": "Personalised learning paths tailored to every student’s strengths and ambitions."
+      }
+    ]
+  },
+  "facilities": {
+    "sectionTitle": "Facilities",
+    "items": [
+      {
+        "title": "Faculty That Inspire",
+        "description": "Experienced mentors who go beyond teaching to guide and motivate students."
+      },
+      {
+        "title": "Learning That Connects",
+        "description": "Concept-based education that links theory with real-world understanding."
+      },
+      {
+        "title": "Technology That Teaches",
+        "description": "Smart classrooms, digital tools, and adaptive learning systems."
+      },
+      {
+        "title": "Labs That Lead",
+        "description": "Hands-on labs that encourage experimentation, curiosity, and innovation."
+      },
+      {
+        "title": "Home Away From Home",
+        "description": "Safe, comfortable residential facilities with discipline and care."
+      },
+      {
+        "title": "Balance Beyond Books",
+        "description": "Sports, wellness, and co-curricular activities for holistic development."
+      }
+    ]
+  },
+  "visionMission": {
+    "sectionTitle": "Our Vision and Mission",
+    "points": [
+      "Create confident and capable learners ready for future challenges",
+      "Blend academic excellence with emotional intelligence",
+      "Redefine intermediate education in India",
+      "Build ethical leaders, not just rank holders"
+    ]
+  },
+  "people": {
+    "sectionTitle": "Visionaries of Dhanik Bharat",
+    "items": [
+      {
+        "name": "Mr. Vikram Narayana Rao",
+        "role": "Founder & CMD",
+        "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=2574&auto=format&fit=crop"
+      },
+      {
+        "name": "Mr. Vikram Surendra Babu",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2670&auto=format&fit=crop"
+      },
+      {
+        "name": "Mr. Kandimalla Sambasivarao",
+        "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=2574&auto=format&fit=crop"
+      },
+      {
+        "name": "Mr. Tirupati Reddy",
+        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2574&auto=format&fit=crop"
+      },
+      {
+        "name": "Mr. Giribabu Alla"
+      },
+      {
+        "name": "Mr. Rambabu Ancha"
+      },
+      {
+        "name": "Mr. Ram Chintalapudi"
+      }
+    ]
+  },
+  "gallery": {
+    "sectionTitle": "Event Gallery",
+    "type": "masonry",
+    "items": [
+      {
+        "title": "Inauguration Ceremony",
+        "image": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=2670&auto=format&fit=crop"
+      },
+      {
+        "title": "Campus Moments",
+        "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=2670&auto=format&fit=crop"
+      },
+      {
+        "title": "Student Engagement",
+        "image": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=2670&auto=format&fit=crop"
+      },
+      {
+        "title": "Leadership Interaction",
+        "image": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=2670&auto=format&fit=crop"
+      },
+      {
+        "title": "Cultural Events",
+        "image": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=2670&auto=format&fit=crop"
+      },
+      {
+        "title": "Sports Day",
+        "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?q=80&w=2670&auto=format&fit=crop"
+      },
+      {
+        "title": "Science Fair",
+        "image": "https://images.unsplash.com/photo-1564325724739-bae0bd08762c?q=80&w=2670&auto=format&fit=crop"
+      },
+      {
+        "title": "Classroom Learning",
+        "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=2604&auto=format&fit=crop"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Begin your journey today!",
+    "subheading": "Admissions Open 2026",
+    "button": {
+      "label": "Enquire Now",
+      "href": "#enquiry-form"
+    }
+  },
+  "footer": {
+    "contact": {
+      "email": "info@dhanikbharat.org",
+      "phone": "+91 XXXXX XXXXX"
+    },
+    "social": {
+      "whatsapp": "https://wa.me/91XXXXXXXXXX"
+    },
+    "copyright": "© Dhanik Bharat Educational Institutions"
+  }
+}
